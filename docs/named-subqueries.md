@@ -1,7 +1,7 @@
 # Named subqueries
 
 !!! info "History"
-    - Added by [qlever#3238](https://github.com/ad-freiburg/qlever/pull/3238)
+    - Added in QLever 0.7.0
 
 Many SPARQL queries need the same graph pattern several times. Standard SPARQL
 has no way to name a pattern, so the pattern text must be repeated at each use,
