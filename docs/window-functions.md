@@ -1,7 +1,7 @@
 # Window Functions
 
 !!! info "History"
-    - Added by [qlever#3848](https://github.com/ad-freiburg/qlever/pull/3848)
+    - Added in QLever 0.7.0
 
 QLever can add a column with **row numbers** to the result of a sorted
 subquery. Joining such results with each other on the row number gives the
@@ -220,7 +220,7 @@ essentially sorting the 5.3 million citizens once. In standard SPARQL, the same
 result requires comparing each citizen with all citizens of the same country,
 which is about 1.2 trillion pairs.
 
-```sparql
+```sparql {data-demo-engine="wikidata"}
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
