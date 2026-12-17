@@ -88,7 +88,8 @@ SELECT ?lake ?geometry ?centroid ?area ?length WHERE {
 
 You can write a materialized view using the `qlever` command-line interface
 (this is the easiest way), via an HTTP request or via `libqlever`, as shown
-below. Simply substitute the relevant placeholders as needed. If needed, the
+below. Simply substitute the relevant placeholders as needed. The name of a view
+may contain letters, digits, underscores, and hyphens. If needed, the
 memory available for sorting the rows of the materialized view can be
 configured using the `materialized-view-writer-memory` [runtime
 parameter](qleverfile.md#runtime-parameters), for
